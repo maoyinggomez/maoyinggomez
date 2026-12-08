@@ -9,8 +9,28 @@ Desarrolladora de software en formación en la Universidad del Valle. Trabajo en
 ### Proyectos
 
 - **[Contratos a la Vista](https://github.com/maoyinggomez/ContratosalaVista)**: explorador de contratos públicos de SECOP II por municipio, año y valor, con enlace a la fuente oficial y descarga de evidencia. Proyecto en equipo. [Ver demo](https://maoyinggomez.github.io/ContratosalaVista/)
-- **[CELUPRO V2](https://github.com/maoyinggomez/celuprover2)**: sistema web para gestionar un taller de reparación de celulares: ingresos, diagnóstico, garantías, roles e impresión térmica. Python/Flask y SQLite. Lo uso en mi negocio.
+- **CELUPRO V2** (código privado): sistema web para gestionar un taller de reparación de celulares. Lo uso todos los días en mi negocio. Más detalles abajo.
 - **[celupro.co](https://celupro.co)**: sitio web de mi negocio.
+
+### CELUPRO V2: sistema de gestión para mi taller
+
+El código es privado porque es el sistema con el que opera mi negocio. Esto es lo que hace:
+
+- **Ingreso de equipos**: cliente, marca y modelo, IMEI, checklist físico y fallas reportadas con cotización.
+- **Diagnóstico y repuestos**: el técnico registra el diagnóstico, los repuestos y el estado del equipo.
+- **Entrega y garantías**: cierre de la orden y reingreso en garantía.
+- **Usuarios y roles**: inicio de sesión con JWT y permisos por rol (administrador, recepción, técnico).
+- **Impresión térmica**: tickets y comprobantes en impresora POS (ESC/POS) con cola de impresión.
+- **Clientes, inventario y finanzas**: métricas de ganancias y ventas mensuales en el dashboard.
+- **Respaldo**: copia y restauración de la base de datos.
+
+**Tecnologías:** Python 3.11, Flask, Flask-JWT-Extended, SQLite, JavaScript, Chart.js, Gunicorn y Render.
+
+![Dashboard de administrador de CELUPRO V2](img/dashboard.png)
+
+![Formulario de nuevo ingreso técnico](img/nuevo-ingreso.png)
+
+*Capturas tomadas con una base de datos de prueba, sin datos de clientes.*
 
 ### Contacto
 
