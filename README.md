@@ -9,12 +9,12 @@ Desarrolladora de software en formación en la Universidad del Valle. Trabajo en
 ### Proyectos
 
 - **[Contratos a la Vista](https://github.com/maoyinggomez/ContratosalaVista)**: explorador de contratos públicos de SECOP II por municipio, año y valor, con enlace a la fuente oficial y descarga de evidencia. Proyecto en equipo. [Ver demo](https://maoyinggomez.github.io/ContratosalaVista/)
-- **CELUPRO V2** (código privado): sistema web para gestionar un taller de reparación de celulares. Lo uso todos los días en mi negocio. Más detalles abajo.
+- **CELUPRO V2** (código privado): sistema web para gestionar un taller de reparación de celulares. Desarrollé la mayor parte de la versión de CELUPRO que uso en mi negocio. Después inicié CELUPRO V2 con mi equipo de la Universidad del Valle, con más funciones. Más detalles abajo.
 - **[celupro.co](https://celupro.co)**: sitio web de mi negocio.
 
-### CELUPRO V2: sistema de gestión para mi taller
+### CELUPRO V2: sistema de gestión para talleres de celulares
 
-El código es privado porque es el sistema con el que opera mi negocio. Esto es lo que hace:
+Es la evolución, hecha en la Universidad del Valle, del sistema que uso en mi negocio. El código es privado. Esto es lo que hace:
 
 - **Ingreso de equipos**: cliente, marca y modelo, IMEI, checklist físico y fallas reportadas con cotización.
 - **Diagnóstico y repuestos**: el técnico registra el diagnóstico, los repuestos y el estado del equipo.
