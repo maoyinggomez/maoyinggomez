@@ -3,7 +3,7 @@
 
 ## ¡Hola! Soy Mao Ying 👋
 
-[![LinkedIn](https://img.shields.io/badge/-MaoYing-blue?style=social&logo=LinkedIn&logoColor=blue)](https://www.linkedin.com/in/masg-g-8b3ba2163/))
+[![LinkedIn](https://img.shields.io/badge/-MaoYing-blue?style=social&logo=LinkedIn&logoColor=blue)](www.linkedin.com/in/maoyinggomez))
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=social&logo=Gmail&logoColor=red)](mailto:maoying1614@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/SebastianLasso?label=Follow&style=social)](https://github.com/maoyinggomez)
 
