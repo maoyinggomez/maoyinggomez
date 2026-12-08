@@ -34,4 +34,4 @@ Es la evolución, hecha en la Universidad del Valle, del sistema que uso en mi n
 
 ### Contacto
 
-[LinkedIn](www.linkedin.com/in/maoyinggomez) · [Correo](mailto:maoying1614@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/maoyinggomez) · [Correo](mailto:maoying1614@gmail.com)
