@@ -34,4 +34,4 @@ El código es privado porque es el sistema con el que opera mi negocio. Esto es 
 
 ### Contacto
 
-[LinkedIn](https://www.linkedin.com/in/masg-g-8b3ba2163/) · [Correo](mailto:maoying1614@gmail.com)
+[LinkedIn](www.linkedin.com/in/maoyinggomez) · [Correo](mailto:maoying1614@gmail.com)
